@@ -1,0 +1,24 @@
+.sobre-mi {
+  padding: 36px;
+  background: #fff;
+  border-bottom: 0.5px solid #e5e5e5;
+}
+
+.sobre-mi-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 680px;
+}
+
+.sobre-mi-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.8;
+}
+
+@media (max-width: 640px) {
+  .sobre-mi {
+    padding: 28px 20px;
+  }
+}
